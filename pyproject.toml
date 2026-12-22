@@ -20,7 +20,7 @@ dependencies = [
     "pdfminer-six>=20231228",
     "peft>=0.21.2",
     # 5.13 미만은 원격 코드 모델(jina v5)을 한 프로세스에서 다시 올리면 AttributeError가 난다 (유휴 해제 뒤 재적재)
-    "transformers>=5.13",
+    "transformers>=5.25.0",
     # EmbeddingGemma 2의 프로세서가 텍스트만 올려도 이미지 프로세서(torchvision)를 불러온다
     "torchvision>=0.26,<0.27",
     # 개념 그래프 TBox·개념을 OWL/SKOS(Turtle·TriG)로 내보내기 (pkb graph export)
